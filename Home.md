@@ -60,10 +60,10 @@ Gameobject Image akan digunakan sebagai tap area karena memiliki pengaturan ukur
 
 # 4 Technical Design
 ## 4.1 Class Diagaram
-![](https://i.ibb.co/SQ1T960/Class-Diagram.jpg)
+![](https://i.ibb.co/KNQZ357/Class-Diagram.jpg)
 
 ## 4.2 Activity Diagram
-![](https://i.ibb.co/MRqbb2M/Activity-Diagram.jpg)
+![](https://i.ibb.co/Hrm00Fn/Activity-Diagram.jpg)
 
 # Administrative Data
 ## 5.1 Server
