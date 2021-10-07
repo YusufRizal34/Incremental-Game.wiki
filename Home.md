@@ -65,7 +65,7 @@ Gameobject Image akan digunakan sebagai tap area karena memiliki pengaturan ukur
 ## 4.2 Activity Diagram
 ![](https://i.ibb.co/Hrm00Fn/Activity-Diagram.jpg)
 
-# Administrative Data
+# 5 Administrative Data
 ## 5.1 Server
 |Item|Value|Note|
 |---|---|---|
