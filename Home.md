@@ -26,6 +26,7 @@ Pada game ini diimplementasikan fitur-fitur berikut :
 ## 2 Technical Overview
 ## 2.1 Target System Requirement
 Platform/OS: Android 4.4
+
 RAM: 512MB
 
 ### Tools Used
